@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=58.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asteroid-2010-lc119-wise-outburst"
+version = "1.0.0"
+description = "Pre-registered forensic investigation of the 2010 WISE 4-band mid-IR brightening and thermal warming outburst of main-belt asteroid (516809) 2010 LC119"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "requests>=2.28",
+    "pytest>=7.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

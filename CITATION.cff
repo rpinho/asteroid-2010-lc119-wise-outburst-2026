@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "Forensic Investigation of the 2010 WISE Mid-IR Brightening and Thermal Warming Outburst of Main-Belt Asteroid (516809) 2010 LC119"
+message: "If you use this code, protocol, or forensic analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/asteroid-2010-lc119-wise-outburst-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  Pre-registered, blind forensic investigation of the reported 1.6 mag WISE
+  W3/W4 mid-IR brightening of main-belt asteroid (516809) 2010 LC119 over
+  1.92 days (MJD 55361.28-55363.19, June 14-16, 2010). Independently fetching
+  raw public JPL SBDB, WISE spacecraft-centric JPL Horizons (500@-163), IRSA
+  WISE 4-band L1b single-exposure (allsky_4band_p1bs_psd) and AllWISE catalogs,
+  co-framed reference stars, and ESA Gaia DR3 TAP neighbors confirms 18/20
+  pristine point-source detections (0.32 arcsec median Horizons match,
+  AllWISE static blend < 0.11%, zero W3/W4 saturation, multi-epoch co-framed
+  reference-star color drift +0.042 +/- 0.056 mag, opposite sign to target),
+  decisively rejecting instrumental and blending artifacts (H1). Across the
+  1.92-day span, W3 (12 um) brightens monotonically by -1.618 mag (4.44x flux;
+  n = 18 clean Spearman rho = -0.9897, p = 6.26e-15), while high-SNR W3 - W4
+  color shifts by -0.405 +/- 0.084 mag (4.84 sigma warmer; monochromatic
+  T_BB: 218.8 K -> 256.5 K; contiguous 4.62 sigma, ascending-only 4.39 sigma).
+  All three pre-registered models select H3 (real dust outburst / active-asteroid
+  thermal warming event), decisively rejecting H4 (constant-color anomalous
+  radiator / technosignature, Delta BIC = -10.07). An extreme slow rotator
+  (P_rot > 65 h, a/b ~ 2.40 at alpha = 31.96 deg) with strong hemispherical
+  thermal/albedo dichotomy remains honestly disclosed as a secondary unexcluded
+  natural alternative. Audited to VERDICT: ACCEPT in Round 2 by an independent
+  blind CLEAN_ROOM referee with bit-identical clean-room reproduction. Directed
+  by Ricardo Pinho; pipeline implementation, statistical analysis, and
+  independent blind CLEAN_ROOM refereeing were performed with AI assistance;
+  all numbers are reproduced from public NASA/IPAC IRSA, JPL, and ESA Gaia DR3
+  archives and locked by 11 automated pytest regression tests. Not externally
+  peer-reviewed.
+keywords:
+  - active asteroids
+  - main-belt asteroids
+  - WISE
+  - NEOWISE
+  - mid-infrared photometry
+  - dust outburst
+  - technosignatures
+  - open science
