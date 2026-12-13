@@ -1,5 +1,6 @@
 # Forensic Investigation of the 2010 WISE Mid-IR Brightening and Thermal Warming Outburst of Main-Belt Asteroid `(516809) 2010 LC119`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25167732.svg)](https://doi.org/10.5281/zenodo.25167732)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 > **Status:** **REAL ACTIVE-ASTEROID THERMAL WARMING EVENT (`H3`) — `H1` ARTIFACT & `H4` CONSTANT-COLOR TECHNOSIGNATURE REJECTED** — Independently audited to `VERDICT: ACCEPT` in Round 2 by a blind `CLEAN_ROOM` referee ([`REFEREE_R2.md`](REFEREE_R2.md), audited commit `839e5ee77b02fc72a36d4a9f0aa4e6ea577598a4`).  
@@ -60,6 +61,26 @@ PYTHONPATH=src python3 src/unblind_lc119.py
 
 # 5. Regenerate fig1_lc119_forensics.png dynamically from results/unblind_lc119.json
 python3 src/make_figure.py
+```
+
+---
+
+## Citation
+
+If you use this code, pre-registration protocol, or forensic results, please cite the archived Zenodo release:
+
+> Pinho, R. (2026). *Forensic Investigation of the 2010 WISE Mid-IR Brightening and Thermal Warming Outburst of Main-Belt Asteroid (516809) 2010 LC119* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25167732 (Concept DOI: https://doi.org/10.5281/zenodo.25167731)
+
+```bibtex
+@software{pinho_2026_asteroid_2010_lc119_outburst,
+  author    = {Pinho, Ricardo},
+  title     = {{Forensic Investigation of the 2010 WISE Mid-IR Brightening and Thermal Warming Outburst of Main-Belt Asteroid (516809) 2010 LC119}},
+  year      = 2026,
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25167732},
+  url       = {https://doi.org/10.5281/zenodo.25167732}
+}
 ```
 
 ---
